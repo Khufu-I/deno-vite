@@ -1,0 +1,8 @@
+{
+  "tasks": {
+    "dev": "deno --allow-env --allow-read --allow-write --allow-ffi --allow-run --allow-sys --allow-net npm:vite",
+    "build": "deno --allow-env --allow-read --allow-write --allow-ffi --allow-run --allow-sys --allow-net npm:vite build",
+    "serve": "deno task build && deno --allow-net --allow-read=./client/dist ./server/main.ts",
+    "test": "deno test --allow-env"
+  }
+}
